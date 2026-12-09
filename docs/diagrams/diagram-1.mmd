@@ -1,0 +1,7 @@
+flowchart LR
+    A[用户浏览器] --> B[Cloudflare Pages 与 Astro]
+    B --> C[应用服务与权限校验]
+    C --> D[Supabase PostgreSQL]
+    C --> E[Cloudflare R2 图片存储]
+    F[管理后台] --> C
+    G[GitHub Actions] -->|验证后部署| B

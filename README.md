@@ -6,15 +6,7 @@
 
 ## 系统架构
 
-```mermaid
-flowchart LR
-    A[用户浏览器] --> B[Cloudflare Pages 与 Astro]
-    B --> C[应用服务与权限校验]
-    C --> D[Supabase PostgreSQL]
-    C --> E[Cloudflare R2 图片存储]
-    F[管理后台] --> C
-    G[GitHub Actions] -->|验证后部署| B
-```
+![系统架构示意图](docs/diagrams/diagram-1.png)
 
 ## 核心设计决策
 
@@ -63,13 +55,7 @@ GitHub Actions 依次运行单元测试、Astro 类型检查、密钥扫描和�
 
 ## 数据模型
 
-```mermaid
-flowchart LR
-    A[餐厅] --> B[评价]
-    A --> C[餐厅资料修改与审核]
-    A --> D[推荐菜与备注]
-    A --> E[吃过标记]
-```
+![数据模型示意图](docs/diagrams/diagram-2.png)
 
 餐厅资料与用户追加内容独立保存，便于保留审核轨迹和各自的撤回边界。
 
