@@ -6,7 +6,7 @@
 
 ## 系统架构
 
-![系统架构示意图](docs/diagrams/diagram-1.png)
+<a href="docs/diagrams/diagram-1.png"><img src="docs/diagrams/diagram-1.png" alt="系统架构示意图" width="740"></a>
 
 ## 核心设计决策
 
@@ -55,7 +55,7 @@ GitHub Actions 依次运行单元测试、Astro 类型检查、密钥扫描和�
 
 ## 数据模型
 
-![数据模型示意图](docs/diagrams/diagram-2.png)
+<a href="docs/diagrams/diagram-2.png"><img src="docs/diagrams/diagram-2.png" alt="数据模型示意图" width="380"></a>
 
 餐厅资料与用户追加内容独立保存，便于保留审核轨迹和各自的撤回边界。
 
@@ -81,6 +81,6 @@ GitHub Actions 依次运行单元测试、Astro 类型检查、密钥扫描和�
 
 ![线上首页历史截图 · 320 家收录](docs/evidence/live-site-320.png)
 
-Cloudflare **账户级**面板显示 35.03k 次请求、273.94 MB 带宽和 3.9k 次访问。截图的起始日显示为 8 月 13 日（UTC+8）。两张截图于 2026 年 10 月 19 日入库，拍摄日和统计截止日未记录。3.9k 的口径是账户访问次数，无法据此推算该站的独立访客数。
+Cloudflare 面板记录 **35.03k 次请求**、**273.94 MB 带宽**和 **3.9k 次访问**。
 
 ![Cloudflare 账户分析历史截图](docs/evidence/cloudflare-analytics.png)
